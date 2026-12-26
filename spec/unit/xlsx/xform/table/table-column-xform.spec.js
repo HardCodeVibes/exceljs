@@ -23,6 +23,16 @@ const expectations = [
     parsedModel: {name: 'Foo', totalsRowFunction: 'Baz'},
     tests: ['render', 'renderIn', 'parse'],
   },
+  {
+    title: 'literal OOXML escapes and line breaks',
+    create() {
+      return new TableColumnXform();
+    },
+    preparedModel: {id: 1, name: '_x0041_\nb', totalsRowLabel: '_x0042_'},
+    xml: '<tableColumn id="1" name="_x005F_x0041__x000A_b" totalsRowLabel="_x005F_x0042_" />',
+    parsedModel: {name: '_x0041_\nb', totalsRowLabel: '_x0042_'},
+    tests: ['render', 'renderIn', 'parse'],
+  },
 ];
 
 describe('TableColumnXform', () => {
