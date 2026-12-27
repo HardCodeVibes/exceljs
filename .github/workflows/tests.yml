@@ -5,6 +5,8 @@ on:
     branches: [ hcv-main ]
   pull_request:
     branches: [ '**' ]
+  # allows to start the tests by hand, for example if GitHub missed a run
+  workflow_dispatch:
 
 permissions:
   contents: read
