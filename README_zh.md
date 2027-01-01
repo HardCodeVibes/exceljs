@@ -2168,6 +2168,7 @@ CSV 解析器使用 [fast-csv](https://www.npmjs.com/package/fast-csv) 读取CSV
 
 使用 npm 模块 [dayjs](https://www.npmjs.com/package/dayjs) 解析日期。如果未提供 `dateFormats` 数组，则使用以下 dateFormats：
 
+* 'YYYY-MM-DD\[T\]HH:mm:ssZ'
 * 'YYYY-MM-DD\[T\]HH:mm:ss'
 * 'MM-DD-YYYY'
 * 'YYYY-MM-DD'

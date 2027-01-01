@@ -2262,6 +2262,7 @@ The formatterOptions in the options passed to the above write function will be p
 Dates are parsed using the npm module [dayjs](https://www.npmjs.com/package/dayjs).
  If a dateFormats array is not supplied, the following dateFormats are used:
 
+* 'YYYY-MM-DD\[T\]HH:mm:ssZ'
 * 'YYYY-MM-DD\[T\]HH:mm:ss'
 * 'MM-DD-YYYY'
 * 'YYYY-MM-DD'
